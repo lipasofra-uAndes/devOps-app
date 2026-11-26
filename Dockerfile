@@ -3,7 +3,7 @@ FROM public.ecr.aws/docker/library/python:3.11-slim
 
 ENV PYTHONDONTWRITEBYTECODE=1 \
     PYTHONUNBUFFERED=1 \
-    NEW_RELIC_APP_NAME=docker \
+    NEW_RELIC_APP_NAME=blacklist-api-local \
     NEW_RELIC_LOG=stdout \
     NEW_RELIC_LOG_LEVEL=info \
     NEW_RELIC_DISTRIBUTED_TRACING_ENABLED=true

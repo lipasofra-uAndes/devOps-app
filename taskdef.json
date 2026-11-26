@@ -22,6 +22,10 @@
         {
           "name": "AUTH_USERNAME",
           "value": "blacklist_admin"
+        },
+        {
+          "name": "NEW_RELIC_APP_NAME",
+          "value": "blacklist-api-fargate"
         }
       ],
       "secrets": [
