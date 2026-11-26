@@ -36,6 +36,10 @@
         {
           "name": "AUTH_PASSWORD",
           "valueFrom": "/devops/blacklist/AUTH_PASSWORD"
+        },
+        {
+          "name": "NEW_RELIC_LICENSE_KEY",
+          "valueFrom": "/devops/blacklist/NEW_RELIC_LICENSE_KEY"
         }
       ],
       "logConfiguration": {
