@@ -26,6 +26,12 @@
 - [Documento de análisis de corridas CI/CD](docs/entrega3/Proyecto%201%20entrega%203%20%E2%80%93%20Documento.pdf)
 - [video](https://uniandes-my.sharepoint.com/:v:/g/personal/ja_sierraa12_uniandes_edu_co/IQDauzIiN8U3SbpA5jWhjv-aAXSLfbeXK7TIugjjbUomnNM?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=fJXNYS)
 
+## Entrega 4
+
+- [Documento de análisis de monitoreo con New Relic](docs/entrega4/Proyecto%201%20entrega%204%20%E2%80%93%20Documento.pdf)
+- [video](https://uniandes-my.sharepoint.com/:v:/g/personal/ja_sierraa12_uniandes_edu_co/IQBJg0LqqGMATIcB43E-EaV1AZHE-erzK3XXDX4frIzedco?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=Djwgar)
+
+
 # Microservicio de lista negra
 
 API REST Flask para registrar y consultar emails bloqueados. Persiste en PostgreSQL en AWS y permite SQLite para desarrollo local. Todos los endpoints de la lista negra requieren un JWT Bearer generado por `/auth/token`.
